@@ -1,6 +1,5 @@
 {
 "vistos": {
-"CBMingFBVV95cUxNdVJYbnRCNUpnSXZ5Rk1Sdm9qeE5lZUVUQmxjSkh4aXhrQ19CMWVOZXhoaU52OHdROHoxX0ZFdEVmcG1MOFF1QlM2Z0NfbWFlcHdXWW9adHlDQ1RjaEJZMk9XSnk0cXBHMGxYRFFOOWFjaG82WFB1X3FhNExJbWdjTV9FVmIyZ1pqZkprb18xcW5jWC1TRmFQcm5tNGEwUQ": 1795617522.990887,
 "CBMi2gFBVV95cUxOZGZBNGNWTV9DckY1ZGpnZ1JjeGs0MUZ2em9DMjNwZVBOY3A2Y2p3cWZ6Q2s1d2tKQmhFYTNoNjdqWGc1eUFDRUpCN3hOTkg2ak5PWks5Y01Rd0xMOWVkNW1YNllIRXJSVWh3T0VjaGh3Z1dtRDBPSFB4bENHR3h2TjdiODU4d21pTTNXRThwRV9tREtFSGZxTkFiMEdraVdURU1oTDlWX2doaW4ycGdtazdOSU05Z0dpTUoybWZCdGhtYzc0dGV6c2M1WUdkcG1oNHRvYkZqMG9CUQ": 1795618172.838573,
 "CBMivAFBVV95cUxOV2tDRVdQSGJwaUxEWGVzTW1Hdzl5OElYcGhlbkV0RGZ4TkQ0bG84cmp4TkdyX0ZkdlYzb216YjhUUGxXczF4RVVOcm1tM2hQWFNvbXVHa1B4eWRObVpuamMtWnJSSFl0TGE4blBjYi0wOXVMOU9xQkFLU2djc3JKLTk4U2pzZDM5UXNJMTBaN20yZFd1ZG9KWXJES1diSTFrWnBOcWowaF9vLUZPdHcyLWtIVGZGUHhLWk1fTQ": 1795618172.838573,
 "CBMiowFBVV95cUxOYWNKamQ2S212dU0xNU16NDVhMlRrck1DN2VLbjVXWlFjRXluVHRFQ3VhNTlCb1JWTjl5VnBEUlhEc1NHR25aMXRBVTFnZ25xUzkyMnpRbnVubjFxN0J3UGlKLWhuRk1Ud2xIc2VMTktwMURtemI1RXUzNGhHYlZ5Y3FvVXljZG5rR29mNjVPa3p2YXZsZTZUbHRKSjA0Mlk5RGh3": 1795618392.408856,
@@ -949,7 +948,9 @@
 "https://www.latercera.com/nacional/noticia/magdalena-pinera-celebra-aprobacion-de-sala-cuna-universal-y-destaca-rol-de-su-padre-en-el-proyecto/": 1795875877.54327,
 "CBMikwFBVV95cUxPem9ycDFWZF9wTVROWnBHdXVlSGJEczhEN3pFYnBHT2VMUzk4STBSV0JlbllCSzNTcWo2MXRyckI2MHh2bjB6eGh3QVY4T25SeGlZUDFra1lUNVY3TmJnMk9hZ0h2VlVGQ3FJbGRlZ0oyWG9uTjNubFFIcXVUM1V3SnUwOEwwNlRsQ2FEeXdLV0tla0E": 1795876097.278431,
 "CBMiogFBVV95cUxOOUdiWnJxUWRyTlg3TkNDUWVJSk9WQ01sT1dsN0VVSHN3MEVrUkE1QU9xa2dTc3Z5TERwVkFNV1JvVFdFMGZmSlFYYjVlTUV3QlZKc1BWTkhaSExoWlFxYUhlQzhpM29GQ2pjTEd5UUFmbTluXzlvZFQ1ZHhQLXgyNEJJZEpGRmRreTdla0l6V1kyUkt4N0d5am9tM2RFWW9JT2c": 1795876531.192457,
-"https://www.latercera.com/politica/noticia/con-la-inclusion-del-pnl-bancada-udi-anuncia-la-promocion-de-instancia-semanal-de-coordinacion-en-el-congreso/": 1795876531.192457
+"https://www.latercera.com/politica/noticia/con-la-inclusion-del-pnl-bancada-udi-anuncia-la-promocion-de-instancia-semanal-de-coordinacion-en-el-congreso/": 1795876531.192457,
+"https://www.diarioconstitucional.cl/cartas-al-director/ac-contra-ministro-rabat": 1795876749.119656,
+"CBMihgFBVV95cUxNcUNCajR0S3hmNmNELVlRaHZmSE14NFdwVTY5bEQwZUxpei0xNENaS3huYmpTa0lBNTdoZWRvTVZaSGg0V3N0ZVpXUlRkNTM5clExLW9yY1c2ZHo5NnFFQlRpQ0VBRVhfeDF0VzdIbnhod3VUV1E0ei13c0prd3ZjbmdDZkUxQQ": 1795876749.119656
 },
 "titulos": [
 [
@@ -3695,6 +3696,10 @@
 [
 "anuncia bancada congreso coordinacion inclusion instancia pnl promocion semanal udi",
 1795876531.192457
+],
+[
+"contra ministro rabat",
+1795876749.119656
 ]
 ]
 }
