@@ -1,7 +1,5 @@
 {
 "vistos": {
-"https://www.diarioconstitucional.cl/legislativo/proyecto-de-ley-busca-impedir-rebajas-de-condena-a-condenados-por-delitos-sexuales-contra-menores-de": 1795734584.784362,
-"CBMi4gFBVV95cUxQSlJFTDFQZmZwSU1wVTd4NGQybFlYaU10MHY2dm5GeHVnT2JXR0dONEMtdWxSVG5rbkdWa2NvS0I3M1BGSmk0dUpubi1pTzZHZ0ZLYU9SWGI1QzRmRUc2QVFpYnRtOXBHbVptTkpCaHVrdldid0YwdkZLbzhjZHJUekczX3JiWGIyYXA2c1RZZWhJbGlNNzBXalFvWlpWQThBVlIwVks5Y184dWl2TnRlUm1xV1c5VWc3SndVZzhiSHhXaHZlMkNRaHRnekNidU9hSm9GR3BWbjIybGk4UjN5Vk93": 1795734584.784362,
 "CBMixAFBVV95cUxOcExJSU96eE42eWxmTXY3V0JNSHYwOTI1aElvQ0F4RHZZNlpKMl95cXNTODVpTDdFVU9wMFEzdkNNODU1elNvQ2hIMWh1dTNoeXdZVjM0cVhpS2Z5VWFDLV8xZlU5dm0tN19DS3NNZlJ0ZUEwTERGd1hxbDIwQnYzdVlHT3oxMjJCbVVjTjZCWHhlOXNsUXlPTUpZeENFMkg3VEtZSXdSLXdmMFNMQlVMOTIxZjkyR3dDOTdIbTE3Ny01MDJq": 1795735018.540003,
 "CBMi0gFBVV95cUxPY2t3S2UzMl9YVnJDd25Ic2lzVlQ2UWxOdW9PWTIzUjZzRDFSdHdCOHRmenRILVdMRllUQlhhY3BtX1UzTWowX0lqeFpnWEhNX1F3VU1maEJrT3dKZjlXQ0J1NWtBa1BocnMzZmYxM3AtSlBoZXZvWXk0ZDV2M1p4dGg5ZGZYdmFGRlc0UWZmam5QWHhHWHYtbVIwbEgxWUg1UUZrN20wY0hpS3g0SDl1dVoxd0pyVk1ON0FFWXhKTXpqX0xjem5mYVZmbjhQLXhna2fSAdIBQVVfeXFMT2Nrd0tlMzJfWFZyQ3duSHNpc1ZUNlFsTnVvT1kyM1I2c0QxUnR3Qjh0Znp0SC1XTEZZVEJYYWNwbV9VM01qMF9JanhaZ1hITV9Rd1VNZmhCa093SmY5V0NCdTVrQWtQaHJzM2ZmMTNwLUpQaGV2b1l5NGQ1djNaeHRoOWRmWHZhRkZXNFFmZmpuUFh4R1h2LW1SMGxIMVlINVFGazdtMGNIaUt4NEg5dXVaMXdKclZNTjdBRVl4Sk16al9MY3puZmFWZm44UC14Z2tn": 1795735454.6881,
 "https://www.latercera.com/nacional/noticia/vacaciones-escolares-volveran-a-julio-mineduc-busca-hacer-coincidir-el-receso-con-el-de-educacion-superior/": 1795735671.492693,
@@ -581,13 +579,10 @@
 "https://www.ex-ante.cl/?p=391827": 1795991542.653867,
 "https://www.ex-ante.cl/?p=391496": 1795992410.601576,
 "CBMiigFBVV95cUxQeTVwRkFaOEpUbDd3aFg0SE15QWRpVDgxaFplREotYTd1TkxkUEdyeFM4eDkxZFJWUkxqNHB5WWZReEZDMEhCbW9icnVRSHVpVF9Gb2MxbTZKWVFKVmNDd0FpZTdfYWh2NnB2NU9fY0hXanlrYzlvamZUeTc0Q2VvbjZOc2E4MUI2RVE": 1795992628.562314,
-"https://www.ciperchile.cl/?p=202495": 1795993713.857996
+"https://www.ciperchile.cl/?p=202495": 1795993713.857996,
+"CBMi1wFBVV95cUxNMzlZeFZOeFpRZDJoSmpBYnU4UWxtSlhrWFYxY3lFamtWX0lVdWlZaWVvX0RxekNoMTk0QTRfQkQxTkFpMlgxMUZheG13R2c2WnVjTmVNd2dZeklEb2VmNmtMckZrdTJ6RTFFb1VHTm4weDFGV0YwLUROd3YtQnVRbWJPd0U2NDBmc2hRMWV0UWpURWVFbWRreGN0blRaZ3ZpUzF2T0d3OFlSMHpxWVF2VTJQTC1JRUJvOHR4TThGMVlJM2JqeXRNZ0RZMlRlb0R6a0FyR2wzMNIB3AFBVV95cUxPc1h5SmZKU1hxSFNXSm53My13NkRyTkhvOHVLVDdNU2VidE1kTHpUdjd5SW9tcmg5cUN6NFJNSVduUmh5emhNTDQ1emRKemJXcWVCSGNJX0xNak9oWnBjRFdkSU5wNExYcjJvNUdsOHBvajFjdFVFYnFwb2E4RE9XZWNHTHlDUmN5LTlXd3l3eUpyTXc4bGpRaVlyV3VBVXlKejRwVEZ1R0lOa1FCaHk5RXo3VlpmMERGZEdxT2NQeGM0VGx5cHlTRnlGTkFmc1dGMGcyQmpfbGc1RzAw": 1795993929.664367
 },
 "titulos": [
-[
-"busca condena condenados contra delitos edad impedir ley menores proyecto rebajas sexuales",
-1795734584.784362
-],
 [
 "chile contra dichos kast nuevos ossandon problema romero vamos",
 1795735018.540003
@@ -2255,6 +2250,10 @@
 [
 "celebro elecciones espana felicito milei resultados victoria vox",
 1795992628.562314
+],
+[
+"2027 cadem chile costo empeorando indica peor seguira sera sostiene vida",
+1795993929.664367
 ]
 ]
 }
