@@ -1,6 +1,5 @@
 {
 "vistos": {
-"CBMi8AFBVV95cUxOZENqOEFkT3JBYlY3M29ZQ2l1Y09KQzlJNmdBQlFjTWVSbnJDaGkybXQzNl93aGM3TllxekQ0eF9lR2xYV084cTA0R0thTDFGUTBSdWdqa1ZENTYxcnhNUkE4T3hWV1pxN3pwcmVxbEFBekcwUmJZN3dEdy1UaVZhRTBQOHlTdGJVQzExYWQ4UmRtNlVjRjdKMFJDcVVuSjc3Z01KTFhESHIxdnpvWWlsS1dCc0thUTByRGlzYlVubi13Tk9WNWRNdHRnTWVPaXBVWG44YlpyRzZBaDR3Ni1ZejlBTlFqTnluS2ZpM2NObkk": 1796401359.754355,
 "https://www.latercera.com/politica/noticia/ojos-de-la-llave-la-dc-invita-a-ximena-naranjo-tras-su-expulsion-de-la-udi-y-el-encuentro-de-longueira-con-nunez-feijoo/": 1796402227.055308,
 "https://www.latercera.com/politica/noticia/la-travesia-por-medio-oriente-de-los-alcaldes-jadue-y-olmos-que-molesto-a-israel/": 1796402227.055308,
 "https://www.latercera.com/politica/noticia/se-podra-usar-la-green-card-en-las-ac-el-enredo-del-pdg-que-los-obligara-revisar-su-reglemento-interno/": 1796402227.055308,
@@ -620,7 +619,8 @@
 "CBMiqgFBVV95cUxNNjYwZXlrQW0zSmtJUU94WkxCbEZma3VZWnJOZzN1X3F0dEh1NWpuaWUzUnVNWVFKOGxzT3k5Q2NQMzJsMHZjTHlLeG9fd3NiRmRLbW1vQTFTVmVWYW02ZDdMdHMzRTNvQ19FWTNjd0VSb3NfQjAtUHJON1R4RW9sLUlvdHNLZFZlbWwtNHhfWDhlenAzVjBzQXlBSTFSOXlTSnVHQlh6b3BjQQ": 1796659899.417335,
 "CBMi0wFBVV95cUxQRW1iT196eWRSZHdUQ1pUZTNid1N0d0JBT2RJQlFSdTljZ1BrckdCSDl1dFN2YXJLSGdGbHJJVkVxemNTZzJZekVJbjV0WGNldmNaS08wYWpZaGZnMGxnNjdpcFBWcWdkMnRJT0JyR2hYM1dfdlMwSmI5ODBsdXdMOGlxUVAxRFVMOURGeGhjbG52TUFwTF9VZjFaZmlTeHZjd1E5MDMtY3dtNGxta1VUUm1XeUVQNlZFcUV1X0lBUHh1U2dGSDdDWnYtQ19IOEdPQlpn": 1796660120.044321,
 "https://www.theclinic.cl/?p=1831167": 1796660120.044321,
-"CBMi3gFBVV95cUxPU05mTUY2ZmtxbVdabVVNUVVXZnkxZXVROC1wVGRpVkt2bEJYa2k0cUxMVERDdFlqNXVZVHlNWnN3eWtWZVc4Rjk1VzNuNWpXeEFtQUJRNlhELVJQOFYtWmlXWnc2S3VEUG15dXB2ZGUtTVpPQlo4SG5HREZ3aUQ3LWpyUU5kUzhQOTRkTUU5bGRaeWdGM0dyWlpxZ0IwMW9UTzQtTkRkb3RLVzRneWg0MWJfeDVPUTFsVGM4XzRzSDlURnlLNzJCS3JrVTB4RkJkcTNacEo0TmVzZGEwbnc": 1796660340.204464
+"CBMi3gFBVV95cUxPU05mTUY2ZmtxbVdabVVNUVVXZnkxZXVROC1wVGRpVkt2bEJYa2k0cUxMVERDdFlqNXVZVHlNWnN3eWtWZVc4Rjk1VzNuNWpXeEFtQUJRNlhELVJQOFYtWmlXWnc2S3VEUG15dXB2ZGUtTVpPQlo4SG5HREZ3aUQ3LWpyUU5kUzhQOTRkTUU5bGRaeWdGM0dyWlpxZ0IwMW9UTzQtTkRkb3RLVzRneWg0MWJfeDVPUTFsVGM4XzRzSDlURnlLNzJCS3JrVTB4RkJkcTNacEo0TmVzZGEwbnc": 1796660340.204464,
+"https://www.latercera.com/politica/noticia/gobierno-defiende-dichos-de-rau-sobre-desempleo-lo-que-hace-el-ministro-es-describir-una-realidad-dura-y-que-es-conocida-por-todos/": 1796660559.950594
 },
 "titulos": [
 [
@@ -2542,6 +2542,10 @@
 [
 "anuncia buenos gobierno nombraran ojos poduje sera sucesor visto",
 1796660340.204464
+],
+[
+"conocida defiende describir desempleo dichos dura gobierno hace ministro rau realidad todos",
+1796660559.950594
 ]
 ]
 }
