@@ -1,6 +1,5 @@
 {
 "vistos": {
-"https://www.theclinic.cl/?p=1830240": 1796354029.973039,
 "CBMitAFBVV95cUxOcnppU0ExUFJWWV9YNWlLQXJjdUt0cW5jb29hR3RmWjlxazZHbURuLWszY0lDMUJKbG9fWEhKaXBMNzI5Z2NmZWl1ZVJuQ0NhMF9Eai1VR2JDZ1ZvU1FrY2FEbm5UN3l5TXBKVGotOWNKVlZGTXhma3htWlVmQWtvSjlBUTJ2QmlmWHFOLWg2Q3FLX1BZeEkxMjNyMl9lR1dVOXdCWWdNSHpkSG1od0dGS2FyeVM": 1796356424.5311,
 "https://www.diarioconstitucional.cl/cartas-al-director/espana-2026-gran-triunfo-de-la-derecha": 1796356860.67215,
 "CBMigAFBVV95cUxPSi1QOUtRWFpGNmllZzA2S01sRDlhcWp1dXpVN2RYQzlZNVpLQzZXR3ZwMTM1N0pETThZbEd0d0VqWEtVNTVvcFFPVEx6QVA0am5KUGJmRWRpSTR0Y2tOajUxclJDdlB4akhpTk9WUEEyNHdqMlY3Vm1rZFpaNFF6LQ": 1796368503.791748,
@@ -630,13 +629,10 @@
 "CBMif0FVX3lxTE9yNjM1TUh3V2J1NE5EM01USTdDM0RHU003cmt4Tk5YWk9DMVc5N3pXMkkzZ2FyeWJ2ZGtGdk13WTczRGhlV3N5TTlXVlFGcDZ1dEllTG1KYXdkRGpfNk8xb0dmRTJTNjd3U0xoRmZtLVpnb01mTjlncEFjb1Via00": 1796610709.182749,
 "https://www.latercera.com/politica/noticia/salida-de-poduje-abre-flanco-en-sectores-afines-al-gobierno-kaiser-acusa-falta-de-transparencia-y-el-partido-cristiano-expresa-preocupacion/": 1796610925.616895,
 "CBMiwgFBVV95cUxPUDgtaFZxQ2Q0bHk5QlNzUllKNzRTd1NIbFVMVmItQmpQSFhvSkFsVE8yNm9iR0ppcHhFLTF1U0hXNDZfbEllSEUtZTlHYnBiRnFpRkRvLTBlSUNxeGhZRy1VenFWWmZOd0M0azE5R2YxbFZJd202X1hsUTVtelFLSzY0MldLWl85c09BS013SXE1LU9uNU55TXRWQTh4d1hTS2YwdWFkRngxU3JVYmNLQVNuMTJvNWZ0YW9LbEE3M2xvQQ": 1796612001.687702,
-"CBMi0wFBVV95cUxNc0dMMVdVMldQaDNjc2dtMnN0OEpzZGljbkFHQlVHSk80WEY3TG1xTHI4OWJYclI2dHR6XzNzdGdBcUZOR1dzeGF3Qnp4RVhEVmZnMWxwSkpiTGNFdXREaHFrSWdobDhxcXU5cmRfT3kzRHc4RF8zM2pza2Z3MlJBZXFJTmpMUTZMc1I1dGUtbWFod1RGX3A5YkNyZkREcVRGM3pfcTBjYmVldS1fbkYyUFIzdFR3bS14cEkyNW5Dajd0UG5KT3ZpQnppU3U1V0RZTlQw": 1796612001.687702
+"CBMi0wFBVV95cUxNc0dMMVdVMldQaDNjc2dtMnN0OEpzZGljbkFHQlVHSk80WEY3TG1xTHI4OWJYclI2dHR6XzNzdGdBcUZOR1dzeGF3Qnp4RVhEVmZnMWxwSkpiTGNFdXREaHFrSWdobDhxcXU5cmRfT3kzRHc4RF8zM2pza2Z3MlJBZXFJTmpMUTZMc1I1dGUtbWFod1RGX3A5YkNyZkREcVRGM3pfcTBjYmVldS1fbkYyUFIzdFR3bS14cEkyNW5Dajd0UG5KT3ZpQnppU3U1V0RZTlQw": 1796612001.687702,
+"https://www.diarioconstitucional.cl/cartas-al-director/la-credencial-que-dicta-sentencia-sindrome-de-down-ley-18600-y-las-sillas-vacias-del-3-de-diciembre": 1796613295.825021
 },
 "titulos": [
-[
-"fecha fija judicial juicio matias ossandon presentada querella rechaza reves senador sobreseimiento solicitud toledo tribunal",
-1796354029.973039
-],
 [
 "alternativa eugenio existe respuesta rivera",
 1796356424.5311
@@ -2604,6 +2600,10 @@
 [
 "caso chile claves limitacion maersk maritima responsabilidad saltoro",
 1796612001.687702
+],
+[
+"600 credencial diciembre dicta down ley sentencia sillas sindrome vacias",
+1796613295.825021
 ]
 ]
 }
