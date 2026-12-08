@@ -1,12 +1,5 @@
 {
 "vistos": {
-"https://www.latercera.com/politica/noticia/diputado-juan-marcelo-valenzuela-pdg-me-siento-respaldado-por-franco-y-pedi-disculpas-a-mis-companeros/": 1796461523.221181,
-"https://www.latercera.com/nacional/noticia/pdi-pericia-vehiculo-encontrado-en-puente-alto-por-crimen-de-estudiante-uc/": 1796461523.221181,
-"https://www.latercera.com/nacional/noticia/formalizar-a-chadwick-la-decision-pendiente-del-fiscal-mario-carrera/": 1796461523.221181,
-"https://www.latercera.com/nacional/noticia/la-ruta-del-gobierno-para-sacar-a-gendarmeria-de-la-crisis-y-transformarla-en-una-policia-penitenciaria/": 1796461523.221181,
-"https://www.latercera.com/politica/noticia/jorge-alessandri-con-el-presidente-kast-en-20-de-aprobacion-quizas-se-abre-una-ventana-para-una-coalicion/": 1796461523.221181,
-"https://www.latercera.com/politica/noticia/la-actitud-del-presidente-kast-ha-sido-de-reconocimiento-a-la-figura-de-pinera-lavin-blumel-y-larroulet-lanzan-libro-el-metodo-pinera/": 1796461523.221181,
-"https://www.latercera.com/nacional/noticia/el-quiebre-que-atiza-un-nuevo-pacto-en-el-colmed/": 1796461523.221181,
 "CBMidkFVX3lxTE1YaW9zTG42anZNekhHdlUzSEFSTDlGLUpjWjJhWWZlYzdMcmkxQWM1NllGSEVoN2VEaTZtTTdHSUIyN2NtalNuMEs0VURwVkoxMVA2cnNRTVMyaTljS1V1M09wUmJyYWo0cmV1VHlaWHJjaFc0b2fSAZcBQVVfeXFMTWpQRWZ1MTk0QmV5Wkh6YjRJUWFReHFIeWxNRlAtZlZTeEc3YzFQbzUxQUU5TDZGY1JqZWpSY0hnQWF0d1Yyd01DbExCdUpWOXlBMGhQcFBCbXJCMWZIZEp0cWRXVnRoY2o0YTdDOTdNVE80TE9sZmdhQVdWbTlrbHk0SjVxd1J5Mk9HWDdIcjNlYzNDOUJmbw": 1796461968.755294,
 "CBMi4wFBVV95cUxOUlZUN2dland3MGxKb29INEVjRGhmMTA5TU9XNzJ0VmNMWVZRY2RNQU50QzRJZlNIUkk0ZFRfUktFZzY1THpkSXdNazYyYWJXZEpFblV0T3Q2VVNGczc3RkNqeTZVQVYxSzh5U0E2RHFFaTZwYmllMDNuQTBoeTVHUVItY0xHNHdZeVY3MHhHUmFsNkNKQzBmTFE3QTJ4WWl1RFlfTEgtaTMwVXV1N0NESzNFbmJMQVU5NzBKZjBLdy1reWFZRlVBakRyZUZCcmFNb3loRmVLRXFVb0hoUXJLTDhmQdIBhAJBVV95cUxPRVBVZXJTQXZEVWhrTFhTVm9JdENPenU0VjhkUFdmLVlBNUNPLW5VTDhjWnJaRmtUN2VmbVA0em1QaVRVUjk4OHB0d1pIR3duWWd5UVBnbUhNY044MkF3X0QzbEk3SGdkMnBzRXF6MGxwRVRhdTMyX1NlWWxnWFVaTEpYUmh5R2NIYnNEUjNjdW10bE5hdDhqZ0RIYW55TFZyTDBFLTRvY3JKbUo1ZnZYa2xFdV9MYm8yb0FEclhoOU5UVXEwN1dQV3BNMTlyYmVtQWphVFhGdFAwTm8yaTBySEZRck9pQ1BFX1VsOWNyU0pHUmdaQ24tMFJkWGRXT3hjQzhXVQ": 1796461968.755294,
 "CBMigAFBVV95cUxPdmNnbFJNSjV0ajhFQkFkRkRkT2RaeGdKeTFGbDhKRFpiV3VPTWZ5UWZScmh3cTRUYVp0SHNJNGVfOFFiQ3NwY1dUN1VQZ1loTExfOGJsYmJ6RVFSMXR4Q1MyR1MyVVBPQUxJNTV0TTdZWmxfQ05tdk1wSW9UbE8tc9IBogFBVV95cUxPOGJpVXpXU3BEeTlQX00xck85VHpkekx2MGIwRElhWFNFNy1oMmw4T21IWVh6OVVOYXBMdkdNZjdLbXRaSk9CcTVSa3AzOUtqM25WREFydXJaeGZQX0xUREpWdmhyTE9LeVZtc2poTGpBY193c2Z4b2taMTFxSEp5ZWtWRkt3QTBVRHFkVFVnTDBfRXBZUlBLQ0dUX3BPWFZiUnc": 1796461968.755294,
@@ -603,37 +596,10 @@
 "CBMiwAFBVV95cUxOZk1icGxRYkdiaU14V3ZJS2tBa1lkajJFeU0zYUhZS2FSV2E0NkYzTFRoRTVTQTVTSU9DdGpfaHJ0SGZoT2Y4THlUNTVUQTMtdXFGTURwbF92clRiWFdGdEs1Qzd2QkMtZUtxQlBUOVpvbFZ4Vk13S0p0emQ1aTRpdkF2UmVuM1ZjNjZMTFdsSGNHdFNMTVB0Q0k2MEw3eVNJVHhScUZ6R1JxbkI2SUN4OER1a0pKZHdreF9IUHRJbDQ": 1796717533.688427,
 "CBMi0gFBVV95cUxOYmEzWGFHSHdIbkRKSXFEOGNvaHBwQk1hM0llblBOYTZIN0ZMQy1uaHN6TWIyRDJjQjdxQ0tCYlNfM25ydVRvbnJFcG9xMzg4dUVZQWdoNVZxUnVVRTBPREpzbHVBSngwZklwVTlCLWtlSERaaVk2VERacDhsYlAtTkgxR0hxT3VzUFVMVENKb2tXV0ZZWk5SYlJaVWxpLTNPenluQkFHQUs5Nk5VdTNVQnRnbWk4eFkzTGp1VXVjLTZCanNRYmVieG1ROHgwMkx2elE": 1796717969.125549,
 "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-de-talca-niega-libertad-condicional-por-riesgo-de-reincidencia": 1796719693.162788,
-"CBMiwwFBVV95cUxNYUxSUEtKblgtcDE3QUNJbUxzSUhpdmdzejJKQlFMM3hyU2U1T1NRSUJ3elp0ZnpXRC1wOWozVHJXaWZRZ3E0VXdVZUN0MVFlUXZZbWluTjRpVnpnS0xLMG05ZkJ3clBwT1VQa1NSU3p4bnpKc1Jfc3VSV1lHZnRHbFRpbUFNNFFrNC11cm1Lc2pfQ3kzODVCcFJjTDVPSG1nX2wxLW9XVy1xakwxaU9yZFVoQkc5U3dVaWNvaXM4M2dEdW8": 1796720127.046139
+"CBMiwwFBVV95cUxNYUxSUEtKblgtcDE3QUNJbUxzSUhpdmdzejJKQlFMM3hyU2U1T1NRSUJ3elp0ZnpXRC1wOWozVHJXaWZRZ3E0VXdVZUN0MVFlUXZZbWluTjRpVnpnS0xLMG05ZkJ3clBwT1VQa1NSU3p4bnpKc1Jfc3VSV1lHZnRHbFRpbUFNNFFrNC11cm1Lc2pfQ3kzODVCcFJjTDVPSG1nX2wxLW9XVy1xakwxaU9yZFVoQkc5U3dVaWNvaXM4M2dEdW8": 1796720127.046139,
+"CBMi2gFBVV95cUxQeGVUd2VrczlmREhTbE1PaGVTR3c1c3NzNkdTSENyNzI2dFhSWXRLQmU1eFJnYkZkZnpjNmo0NnVST2F4RmdTaHkwb3BqM0I4aWFNWUJwemZVLTc2WGxPRVRDMFI4NlBEdzQxbTNJRzU5czE0Z2t4OHMtb2FaNDNCbEEweU9VQ2tKNGNYQzh4alVjWTh0X3lqdk1sVDNUUU5IcEVqbXpnTGphbGliSWQwbGhMbjlHV0hySVYzVHE1dFNsbmxYbFRRanFCNk9KQVVnYjhWaEdWM25fdw": 1796720778.351407
 },
 "titulos": [
-[
-"companeros diputado disculpas franco juan marcelo mis pdg pedi respaldado siento valenzuela",
-1796461523.221181
-],
-[
-"alto crimen encontrado estudiante pdi pericia puente vehiculo",
-1796461523.221181
-],
-[
-"carrera chadwick decision fiscal formalizar mario pendiente",
-1796461523.221181
-],
-[
-"crisis gendarmeria gobierno penitenciaria policia ruta sacar transformarla",
-1796461523.221181
-],
-[
-"abre alessandri aprobacion coalicion jorge kast presidente quizas ventana",
-1796461523.221181
-],
-[
-"actitud blumel figura kast lanzan larroulet lavin libro metodo pinera presidente reconocimiento sido",
-1796461523.221181
-],
-[
-"arriagada atiza colmed crispi nuevo pacto quiebre versus",
-1796461523.221181
-],
 [
 "elecciones espana",
 1796461968.755294
@@ -2469,6 +2435,10 @@
 [
 "condicional corte libertad niega reincidencia riesgo talca",
 1796719693.162788
+],
+[
+"1973 condena conyuge dano fisco golpe hijos juzgado millones minero moral pagar torturado trabajador",
+1796720778.351407
 ]
 ]
 }
