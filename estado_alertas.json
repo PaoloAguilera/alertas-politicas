@@ -1,6 +1,5 @@
 {
 "vistos": {
-"https://www.diarioconstitucional.cl/accion-de-proteccion/corte-suprema-rechaza-proteccion-contra-denegacion-fundada-de-carta-de-nacionalizacion": 1796573514.320784,
 "CBMilwFBVV95cUxNdzRuUGdmV0pBRkFudkVSUXNhc2YzT0dNUzlJRzBfdnhCTC1sUEJfcXFXUVVNVDNqdUZXbFB1aHM4RHgzOWlfOWkzS3hKZUE0MGNoMHoxRXJrODNpcWdvYnhIZ1pkbmM1cjJkNjJDSWVESDdOX09FMDF5Rmdrd19kckZvclNsY21GV21JbmMwS283VEs5LS1z": 1796573948.192378,
 "CBMiwwFBVV95cUxPRVR6SDBRMXoya1JDcDA4U1FQd0l0RjhvdEpGTXVWWS0zNzJkeEJ2NThjdHlpRWpCU1BpVHhKQnBMT0NKN0FzRm1XUXdDLWtrV3ZNRWVKUlcyWnFZekdtNHhYa0Q2MEFfRTdOWHoyTUdSdkFJdllkNzR4dUJtU29ZMl9RR3hrOU1oRERLMDJ2UkNwdDhQODNSU2l0OVZUZHZaWnpjQmxlYkpwdVNrUE1xOHc3dF9PUy01QXNTc2FZblVYREU": 1796573948.192378,
 "https://www.latercera.com/politica/noticia/arenas-declara-que-poduje-ya-no-tenia-la-confianza-del-presidente-los-ministros-no-pueden-andar-peleandose-por-los-diarios/": 1796573948.192378,
@@ -649,13 +648,10 @@
 "CBMipAFBVV95cUxPNWRMbE1rckF1Qm1oZEppcFFYT28yenVQUGJtVWp0OTN6SG5PaWE4MGFOQ3hMRnFjN015TmJQTHZ3aGtuLVdMX2lHRUlzVjcwQ0dka0JNOFp2dFVZeEJUVk1FSGFWNExXNi1na0RmMGpUVEFHMTJZSElnY3hYNWRYSnREcVdNU2xHN0VqWE9JQU16RTRzLXJZcHh5TW5RbDA5ZE5lVQ": 1796832646.372372,
 "CBMijgFBVV95cUxNTkNqb2NMWjdfRWFVSE82SkNsb3JNY08wZHVueEtQbUpiU01FSFhxWlJsSjYydzNiWDZZVEFVeWU1RTI5MXYtczkwOHJ2UTFCb2hzZ08tMFNCMUxfSFFfazFYV0RNN213V3RXa3Rpc2ZRa2thaXJHeUtYTEVkaUdtVWR4MlFWUVdqdHhYNkdR0gGTAUFVX3lxTE9BbDh3X0FYM3JER0dqX2JCUk1LNXJMbTZZLUZxM3MyYlI2U3RXUHJJTG9tZ0VQdWFvVW9pNUQ4UDVDUkRpZW9TRkotOTdiYXBjOC04M3V1SDdCdUs4SENfZnkxTlVCR3FmV05qQUpOQm00ME9oOEo1b29LM1Z1Wjd6RVc5T0lrN0JiVHJKTEJ6VUdIOA": 1796832646.372372,
 "CBMitAFBVV95cUxObEV2S0ZrWFNOSXI1aFFFN0pBN0pBNGttd0lkbE0yQUN4UHgzYVE3bnlmTmZLSkZYSDJveWRHWUdLU3dSdDJNRkxYTGN3SVczMmhORGJreld3SngtbjZFSE9aUWtnNWxMZHl4ZnFYLXNPU29mdGdKaXNSSFNvUmkxSnJfYWM4aXU0Ync1UlVPdGwxc3VZam5Qalh4VXcya1hQZWxiNXJrWXdKYXdNMXg3MkFMblY": 1796832646.372372,
-"https://www.latercera.com/politica/noticia/tras-asumir-en-la-segegob-arenas-afirma-que-propuesta-de-fusionar-el-ministerio-con-interior-esta-plenamente-vigente/": 1796832646.372372
+"https://www.latercera.com/politica/noticia/tras-asumir-en-la-segegob-arenas-afirma-que-propuesta-de-fusionar-el-ministerio-con-interior-esta-plenamente-vigente/": 1796832646.372372,
+"https://www.latercera.com/politica/noticia/bachelet-y-boric-participan-en-seminario-con-foco-en-el-reordenamiento-mundial-y-la-soberania-nacional/": 1796832872.548251
 },
 "titulos": [
-[
-"carta contra corte denegacion fundada nacionalizacion proteccion rechaza suprema",
-1796573514.320784
-],
 [
 "agenda defiende emplazamiento kast longton mirosevic seguridad",
 1796573948.192378
@@ -2647,6 +2643,10 @@
 [
 "afirma arenas asumir fusionar interior ministerio plenamente propuesta segegob vigente",
 1796832646.372372
+],
+[
+"bachelet boric foco mundial nacional participan reordenamiento seminario soberania",
+1796832872.548251
 ]
 ]
 }
