@@ -1,12 +1,5 @@
 {
 "vistos": {
-"https://www.latercera.com/politica/noticia/ojos-de-la-llave-campanas-de-boda-en-la-izquierda-chilena-y-la-otra-exministra-que-asesora-en-el-congreso/": 1797007117.037157,
-"https://www.latercera.com/politica/noticia/el-encuentro-de-kast-y-el-ministro-arenas-con-el-cep/": 1797007117.037157,
-"https://www.latercera.com/politica/noticia/reforma-migratoria-gobierno-mide-fuerzas-con-mirosevic-y-oficialismo-evalua-votarla-en-sala-sin-informe-de-constitucion/": 1797007117.037157,
-"https://www.latercera.com/politica/noticia/evitar-diferencias-publicas-bromas-con-mirosevic-y-lo-que-dejo-el-nuevo-encuentro-entre-boric-bachelet-y-la-oposicion/": 1797007117.037157,
-"https://www.latercera.com/nacional/noticia/el-tiron-de-orejas-de-la-contraloria-al-ministerio-de-transportes-por-atraso-en-el-reglamento-de-ley-uber/": 1797007117.037157,
-"https://www.latercera.com/nacional/noticia/leonor-varas-se-va-del-demre-jubilazo-a-los-75-anos-impulsado-por-boric-fuerza-el-adios-de-la-encargada-de-la-paes/": 1797007117.037157,
-"https://www.latercera.com/nacional/noticia/suprema-deja-firme-condena-contra-alcalde-cicardini-y-da-luz-verde-a-multa-por-mas-de-600-millones-tras-irregularidades-en-copiapo/": 1797007117.037157,
 "https://www.ex-ante.cl/?p=394017": 1797007658.168344,
 "https://www.theclinic.cl/?p=1833054": 1797008700.023417,
 "https://www.latercera.com/nacional/noticia/decretan-en-prision-preventiva-a-hermanos-nanco-y-a-santibanez-por-caso-de-estudiantes-uc/": 1797008968.57394,
@@ -454,37 +447,10 @@
 "CBMi2wFBVV95cUxQTEJGdW55QXg3amN6em9tOG42WlVxbi12TFQ3b1RWdThia1EzM3FQVlp4aTMzVC1BTmJudVItMGJCaWpUaXZZTHlDLVJxMEFkWlpWSm9CTlItX2lNYkFKeHVNamttSWZ3TGRkc3V4OTFHT3lMamlrckFGaTY0c2JDZjJHc01mdjJpUHh2RXZNeU5CWVpERjRfTkpMVTZwYW8tQ0FwRUlTUDNfX2k1RVpvQi1iTEJmMlloMGZtbEpBQklyaElxNUZlWC1HUG16b2ZrbGdFLXFkbzNaWUXSAfwBQVVfeXFMTTlackRpMjgxQkNjdHZlaDVYLW1mRTF5ZDZBeHlWTXBwc2lvZzd4a0FTMllGOWQyYUN0N0l5YUxTZHV1N3V0MTZMYXd6YldBUUFQT2xVYXNXTlZ5MzQ5Q3B3RzZkRVVoX2lDUE5CUkI4OHlSUUdiS2tGV08xOTRMYWwzVzByaFBxcmc3Wm9QUGNsSXF5WHpPX0RtYm9MSXBGR25wcENZM2ItZjhpcldNTGVLZFU4bDdYZHNWOHB0OEFZazN1bFVjQ1RnTHJYRUJTQTFSTURya2xfaGJ5d2J1OE1VSW1TOVJvNUtQYmlqU0NteVp0bjBBQ2x1N0JP": 1797266252.291396,
 "CBMiygFBVV95cUxPUmpBWDBpZEgySkVuQWRwUG96MTlfeTI5cERiNy1rSkp0NkZzWi1NT0dkTVZuR0t4ZkppZUFTbnB6T29iaUlmUHJEMkZDUkdBLUhIRmJ4TkNhbTdsUEpMRHE0TFdfcm5PREFvYjlzUHNmS0Y2bWFsYlVvZWJIekZ4aF9weFg3T1c0UkZpRWVscGY2WV9jZ3hUeVVsU0I3Z3I2YWdSOEc4MUhwUzFQNGQteVNHcDEtUWZrTGdJNlF2d2FONVI2V3RPTGlR0gHrAUFVX3lxTE81Y3ZSaWl4UXBrTml1RDFqMExDVm9UVG51dWxKQTJQQlItMks5TmY2aDVfcHFnMjR3cWkzOGc4YVpGdElIbEdqSFFlcW5zVVJGUTZEQm9VMWhzZFRGamg0dC16b2VZcHFpdEhmMHFSSjBwR2p6VlA0cVdWWmh6Rm5yMlJGT1pQOGhTd0FHd2tTZDlsdHlwczdnak5JbHdkN01KQkJpMXVBQkhzYm93Q1BxWlFHZ1lEQ0pUSnlPV1o1akxpdUROLVJJZ2lTR1NUUks3WUZTRndRSGRaUzB1N2E0Q1NaWkhzWU1VeTA": 1797266252.291396,
 "CBMidkFVX3lxTE95VnFDSGpDNXVnbHJjNTM0RlJvNWpLTEg5UGJaUE1WVmdpbUtGRVpVVWRoNHlCc3lCQWZTYW5tQnNWem9uZTVxci1rY2htMWZOdUFkM1UwSXBsVVVrR3ptTDRENnZVZE9RODFvZGh6RGdUUzhlQ0HSAZcBQVVfeXFMT2pISXpqR2tVTWgxNTI5S1h0WW55eVNST3FMWnhaVjE5Tk4yRmJZS1FJMkZfanNNc2QxT3o2NU1Db29vTzVVT2ozTWpLU0FYVkI5bHFqWUdkVy1vdnF3QWJ3M1VMT3kyb3lvV2V1VGFzVlNXNUJhU01wZVNLYXV1SWNrYVR0RVQzeGZWUW5rc1dxZEktWjB3NA": 1797266252.291396,
-"CBMi1gFBVV95cUxOTjNyUUNTMGswNFplcGpoNHRCZmZTWGc5azlQOUJDQy1SelhXYS1NWVN1d2RMaGFwa3VPMDRKVGRjcmpRX2FXM09ZOHV6bjBXbmNYRjZfdF9pd1ZIS0lCZU90dzhhNVphdDhUYTFFUm9sVWRQTlJORXpGRGJfMkducUNJZnRWd2pVRFJheUlNYzJTVDhNNGZXckRJSy1IWU8wZGhDOGZhNXRaM1hOQXdzOVlKZnhycVJjUVE1cXdmdXhDblRxQXJZel91OWJ6Z3dpNzhKUXdn": 1797266252.291396
+"CBMi1gFBVV95cUxOTjNyUUNTMGswNFplcGpoNHRCZmZTWGc5azlQOUJDQy1SelhXYS1NWVN1d2RMaGFwa3VPMDRKVGRjcmpRX2FXM09ZOHV6bjBXbmNYRjZfdF9pd1ZIS0lCZU90dzhhNVphdDhUYTFFUm9sVWRQTlJORXpGRGJfMkducUNJZnRWd2pVRFJheUlNYzJTVDhNNGZXckRJSy1IWU8wZGhDOGZhNXRaM1hOQXdzOVlKZnhycVJjUVE1cXdmdXhDblRxQXJZel91OWJ6Z3dpNzhKUXdn": 1797266252.291396,
+"https://www.latercera.com/politica/noticia/kast-interviene-en-episodio-entre-cancilleria-y-defensa-por-campos-de-hielo-sur-y-pide-a-ministro-barros-replegarse/": 1797266472.974962
 },
 "titulos": [
-[
-"boda campanas chilena contratacion daniel genera izquierda jadue llave ojos recoleta ruido",
-1797007117.037157
-],
-[
-"arenas cep encuentro kast ministro",
-1797007117.037157
-],
-[
-"constitucion evalua fuerzas gobierno informe mide migratoria mirosevic oficialismo reforma sala votarla",
-1797007117.037157
-],
-[
-"bachelet boric bromas dejo diferencias encuentro evitar mirosevic nuevo oposicion publicas",
-1797007117.037157
-],
-[
-"atraso contraloria ley ministerio orejas reglamento tiron transportes uber",
-1797007117.037157
-],
-[
-"adios anos boric demre encargada fuerza impulsado jubilazo leonor paes varas",
-1797007117.037157
-],
-[
-"600 alcalde cicardini condena contra copiapo deja firme irregularidades luz millones multa suprema verde",
-1797007117.037157
-],
 [
 "heredo ministro minvu pendientes poduje rolando salida tareas",
 1797007658.168344
@@ -1800,6 +1766,10 @@
 [
 "alto asume crisis desempleo hacer laboral mejor ministro puede responsabilidad trabajo",
 1797266252.291396
+],
+[
+"barros campos cancilleria defensa episodio hielo interviene kast ministro pide replegarse sur",
+1797266472.974962
 ]
 ]
 }
