@@ -1,6 +1,5 @@
 {
 "vistos": {
-"https://www.diarioconstitucional.cl/educacion-civica/que-es-un-decreto-ley": 1797801932.036636,
 "https://www.diarioconstitucional.cl/educacion-civica/que-es-el-homicidio-en-chile": 1797802367.266752,
 "https://www.diarioconstitucional.cl/educacion-civica/el-ministerio-publico": 1797802367.266752,
 "https://www.diarioconstitucional.cl/educacion-civica/que-es-el-sufragio": 1797802367.266752,
@@ -1003,13 +1002,11 @@
 "https://www.latercera.com/nacional/noticia/es-una-coincidencia-poco-habitual-es-atribuible-la-muerte-de-animales-a-la-contaminacion-del-mapocho/": 1798060438.155985,
 "CBMi8wFBVV95cUxQZjM3blphbEttVzUyOG5wTjdrMWZUX3RDMGJraTh3bDNsa0UwMWl4YU1HREctZHpKcnJQUGNlMGtKNVE5X09KRVVabWszZ2FRcU4yYVpRNm5lNnpyVDNSamdOeThuOWVKZWZNUmI3dVJ0MDI2VnppWThtbGlwdDdSR2Q3cy1ER1ZjSzR6NFgxX1ZqLThqLXhkSWdHZndaS3BtU2ZYZ0xVb09LcFBVVmR2Wk9pSGhlMzVvRzY1ZE94WFQyT0NIRDZnR09IWGRLY3JINGxmWG9IY2VxOXdBMzdJeDBhMldWVWdJRDVsWmNKOEtteUU": 1798060438.155985,
 "CBMi8wFBVV95cUxPR282XzF3d0lCWU8wRE0tbzAzZ0lQemF0a25MVWlWRzBTTUlDYy1kQ1I3OHZ1TTFrTWJfM3VnZU1nWnlWSVhrMWNNNWpxYXc4WG5POFlUS1g2Rnk5RlRoZUplV3lHUVJJU2tsRGNzVEhTQ2FVb1JUckM0dXhHR2gtVkU2QUNrMVc5MHhleFQ5ZDdxalZ0T2lnN2tiZlE2Y2hsNTQ4aTlraEpkdG4xcDNlZi16M25Pb1R5MnBBYXd4M2tBempReWxOc0FKOS00SjRkazVWdkVzVDAtLXRFSzFmMnhXdHUtMUNULTJjT1VneFJibFE": 1798060873.365003,
-"CBMi-wFBVV95cUxNX0lJeG5QUnVISm9uV0NUeVlMVWJUY2lnbHFhQ0xiY0xEQVJXTFF3NU96TEpscGdDZEhoVFNLajlWckNXRFh4eDk0U1BGbDNDUG5ITXJXZUNONjVOcjdBVVQ5dDItbVRwWmViR0haTVBZUVhsclRFZktUdFFQRXVRUG1HZHFfU2U0c3ZXOHp3VExSQ2p0RzN5OGZkUWxEQnZ1TFRqTXBncjNWUWhzdUZPQkZnM1p2cnF2d2hxdHBJSWR0QTF0ekZ3YlpuOTB2cUlfdXJTUkY5QWpRdDlldGJEb0t1ZmF4SHBpOEpkRU1iUkJISTU1Rk9XX19law": 1798060873.365003
+"CBMi-wFBVV95cUxNX0lJeG5QUnVISm9uV0NUeVlMVWJUY2lnbHFhQ0xiY0xEQVJXTFF3NU96TEpscGdDZEhoVFNLajlWckNXRFh4eDk0U1BGbDNDUG5ITXJXZUNONjVOcjdBVVQ5dDItbVRwWmViR0haTVBZUVhsclRFZktUdFFQRXVRUG1HZHFfU2U0c3ZXOHp3VExSQ2p0RzN5OGZkUWxEQnZ1TFRqTXBncjNWUWhzdUZPQkZnM1p2cnF2d2hxdHBJSWR0QTF0ekZ3YlpuOTB2cUlfdXJTUkY5QWpRdDlldGJEb0t1ZmF4SHBpOEpkRU1iUkJISTU1Rk9XX19law": 1798060873.365003,
+"https://www.theclinic.cl/?p=1837915": 1798061309.044498,
+"CBMi3AFBVV95cUxPZjlkalo4cnRLQ002RUxaeEEzWDdtVDY3amdrZEkxWG52aFd6NU9LWDJGSDIzb1VEZDBKSnc5TWYxcHNGeFpQNFpIUU1MaGQtRnMtWUtVci1aSU9UdUtJRXBxa29QWDBZdm0tbDlWTlFfOVJqRGMwZW5pVDJxYTNkVkYtdkQ3dTVaZ2NQbzdFTVpYRUxpS2pSc2RGUUlCUHBlQlhWVkwwbTRDTnRVMklwOGRnOHdaT2t0eUNzaDNOclpaN3ZJWHRPUmZ6S25vTlFybHZKRUc3X2hGa0NX": 1798061309.044498
 },
 "titulos": [
-[
-"decreto ley",
-1797801932.036636
-],
 [
 "chile homicidio",
 1797802367.266752
@@ -4029,6 +4026,10 @@
 [
 "arenas engano ministra oficialistas peticion renuncia sintieron toledo votos",
 1798060873.365003
+],
+[
+"difundio diputada falsa informacion ministra pdg presunta ramirez renuncia toledo",
+1798061309.044498
 ]
 ]
 }
