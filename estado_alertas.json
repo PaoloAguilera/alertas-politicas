@@ -1,10 +1,5 @@
 {
 "vistos": {
-"https://www.diarioconstitucional.cl/educacion-civica/que-es-el-homicidio-en-chile": 1797802367.266752,
-"https://www.diarioconstitucional.cl/educacion-civica/el-ministerio-publico": 1797802367.266752,
-"https://www.diarioconstitucional.cl/educacion-civica/que-es-el-sufragio": 1797802367.266752,
-"https://www.diarioconstitucional.cl/educacion-civica/la-administracion-publica": 1797802367.266752,
-"CBMifkFVX3lxTE0tdWVYM1RicGhfSG9FTDMwdDRteG5lQ0ZfamFyYjFGZ1Y1Y3FhTTB1ZkFRcmJ4bmhPakdiTWhmV0JtSUYzaXNWbVR6bkR4Y1BqdUMwUW5hRVdXeW5aQnhLcGktQllxeWhERG8wSUNXaDkwQ0Z4QjY2Q0t4SlRBdw": 1797802367.266752,
 "https://www.diarioconstitucional.cl/educacion-civica/derecho-a-la-salud-2": 1797802809.231199,
 "https://www.diarioconstitucional.cl/educacion-civica/que-es-la-colusion-de-empresas": 1797802809.231199,
 "https://www.diarioconstitucional.cl/educacion-civica/el-crimen-de-guerra": 1797802809.231199,
@@ -1005,29 +1000,10 @@
 "CBMi-wFBVV95cUxNX0lJeG5QUnVISm9uV0NUeVlMVWJUY2lnbHFhQ0xiY0xEQVJXTFF3NU96TEpscGdDZEhoVFNLajlWckNXRFh4eDk0U1BGbDNDUG5ITXJXZUNONjVOcjdBVVQ5dDItbVRwWmViR0haTVBZUVhsclRFZktUdFFQRXVRUG1HZHFfU2U0c3ZXOHp3VExSQ2p0RzN5OGZkUWxEQnZ1TFRqTXBncjNWUWhzdUZPQkZnM1p2cnF2d2hxdHBJSWR0QTF0ekZ3YlpuOTB2cUlfdXJTUkY5QWpRdDlldGJEb0t1ZmF4SHBpOEpkRU1iUkJISTU1Rk9XX19law": 1798060873.365003,
 "https://www.theclinic.cl/?p=1837915": 1798061309.044498,
 "CBMi3AFBVV95cUxPZjlkalo4cnRLQ002RUxaeEEzWDdtVDY3amdrZEkxWG52aFd6NU9LWDJGSDIzb1VEZDBKSnc5TWYxcHNGeFpQNFpIUU1MaGQtRnMtWUtVci1aSU9UdUtJRXBxa29QWDBZdm0tbDlWTlFfOVJqRGMwZW5pVDJxYTNkVkYtdkQ3dTVaZ2NQbzdFTVpYRUxpS2pSc2RGUUlCUHBlQlhWVkwwbTRDTnRVMklwOGRnOHdaT2t0eUNzaDNOclpaN3ZJWHRPUmZ6S25vTlFybHZKRUc3X2hGa0NX": 1798061309.044498,
-"CBMi6AFBVV95cUxNcnlfczBpanI1RkVfZWZ4azFBbkNtT1VkM04yRWN4Rk9pTmVoTVV1ZDhVbm9oOW1zM3F0M2JCVUhlZUZrOGpmS0lwQzlvRW5YWjhKVjYwT2xIVXdFeWJqdGNuaXFYX2V2ZDdpVW44QkVCdTRabjUtRm5GYTFFTC10SndYenpfbVNhVzZ4MV8ydTc4eVFUdVBzb2xJaWl6S09Jd0JlMHk3ZmszV196Y1VXNEVHVmNqZDZWOExScng4b2ZSTVBMaVRyV2o3VG9YanNPS0tfcUd4V0duQW5KZEZzTkFYR3pacGJh0gH8AUFVX3lxTE9sXzhFMDRpN2lPUWJZTHhyWFhSR0Nydms3STQ5dXhUV0NjN1NmRFpzNWh0dUJPYW16Tm5STWdEbzRBdUxxWFMtT3g2aUJ1dkcwbllVX19MendTN2lMYm5uNV9SbEstSmFWNWxmYjNWR0pDSlpkaHFyOFNfUjQ1WlpjeTRYQVdpdXkza1l4alo5a0JZaVgxbjNObnRHdXJ1M29tbDMzdUNoRlRtLXlBUC1NYXNrTl9KSDVPZ1BiQWdUTHM2Wm9aZmd3bEZnNnk3cWxFYzREMjhPU3NCdzkxaGVxVmt2d3JJaHNPSVFZSXJvbjRjeS14NDRwdFlhQQ": 1798061528.89794
+"CBMi6AFBVV95cUxNcnlfczBpanI1RkVfZWZ4azFBbkNtT1VkM04yRWN4Rk9pTmVoTVV1ZDhVbm9oOW1zM3F0M2JCVUhlZUZrOGpmS0lwQzlvRW5YWjhKVjYwT2xIVXdFeWJqdGNuaXFYX2V2ZDdpVW44QkVCdTRabjUtRm5GYTFFTC10SndYenpfbVNhVzZ4MV8ydTc4eVFUdVBzb2xJaWl6S09Jd0JlMHk3ZmszV196Y1VXNEVHVmNqZDZWOExScng4b2ZSTVBMaVRyV2o3VG9YanNPS0tfcUd4V0duQW5KZEZzTkFYR3pacGJh0gH8AUFVX3lxTE9sXzhFMDRpN2lPUWJZTHhyWFhSR0Nydms3STQ5dXhUV0NjN1NmRFpzNWh0dUJPYW16Tm5STWdEbzRBdUxxWFMtT3g2aUJ1dkcwbllVX19MendTN2lMYm5uNV9SbEstSmFWNWxmYjNWR0pDSlpkaHFyOFNfUjQ1WlpjeTRYQVdpdXkza1l4alo5a0JZaVgxbjNObnRHdXJ1M29tbDMzdUNoRlRtLXlBUC1NYXNrTl9KSDVPZ1BiQWdUTHM2Wm9aZmd3bEZnNnk3cWxFYzREMjhPU3NCdzkxaGVxVmt2d3JJaHNPSVFZSXJvbjRjeS14NDRwdFlhQQ": 1798061528.89794,
+"CBMikgFBVV95cUxOTzh5dEIxRWQwSHdlNVh4bDBsNU5XYlNzQ2Y4U0VMWVpWQjJPTmxscEZmQUdUS1JhbXI4SkhqT0hYZVZpZlVzaE5LbDRSMVpkV04xRTR1U2V5a2hIUHozUnpJX09yS01ZLXNjN1dhSHR5ZkRSaDV3b3hJS1lxcHdnekVyc2hGRl9zMnFNblJfUzI4Zw": 1798061746.287248
 },
 "titulos": [
-[
-"chile homicidio",
-1797802367.266752
-],
-[
-"ministerio publico",
-1797802367.266752
-],
-[
-"sufragio",
-1797802367.266752
-],
-[
-"administracion publica",
-1797802367.266752
-],
-[
-"derecho salud",
-1797802367.266752
-],
 [
 "colusion empresas",
 1797802809.231199
@@ -4031,6 +4007,10 @@
 [
 "difundio diputada falsa informacion ministra pdg presunta ramirez renuncia toledo",
 1798061309.044498
+],
+[
+"antofagasta buses control detenido extranjero infracciones ley multas siete transito treminal",
+1798061746.287248
 ]
 ]
 }
