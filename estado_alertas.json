@@ -389,7 +389,8 @@
 "https://www.ciperchile.cl/?p=203357": 1798386660.084166,
 "https://www.latercera.com/politica/noticia/fa-condena-amenazas-de-eeuu-contra-cuba-y-defiende-que-soberania-no-se-condiciona-por-criticas-legitimas-a-su-gobierno/": 1798387444.905132,
 "https://www.theclinic.cl/?p=1838787": 1798389280.29287,
-"https://www.latercera.com/nacional/noticia/rebrota-incendio-forestal-en-quilpue-dos-aviones-cisterna-y-un-helicoptero-apoyan-el-combate-de-las-llamas/": 1798390365.149373
+"https://www.latercera.com/nacional/noticia/rebrota-incendio-forestal-en-quilpue-dos-aviones-cisterna-y-un-helicoptero-apoyan-el-combate-de-las-llamas/": 1798390365.149373,
+"https://www.latercera.com/nacional/noticia/foro-permanente-de-politica-exterior-rechaza-amenazas-de-eeuu-contra-cuba-y-llama-al-gobierno-de-kast-a-denunciarlas/": 1798391173.13362
 },
 "titulos": [
 [
@@ -1571,6 +1572,10 @@
 [
 "apoyan aviones cisterna combate dos forestal helicoptero incendio llamas quilpue rebrota",
 1798390365.149373
+],
+[
+"amenazas contra cuba denunciarlas exterior foro gobierno kast llama permanente politica rechaza",
+1798391173.13362
 ]
 ]
 }
