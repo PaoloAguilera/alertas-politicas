@@ -371,7 +371,8 @@
 "https://www.diarioconstitucional.cl/educacion-civica/la-herencia-vacante": 1798430483.327493,
 "CBMifkFVX3lxTE0wWWladlJ1NjhZRnd3cU1VZFBYOElHbkxQRUVlWkc1UDdndGNYVTUzNGpITlUxQWVsR1daN0o0dmlHRUxzMnpGNnFuUnVrZHdvU0drOVNIM1QydTdhaG9aYkFLNWFQX0NpZ2FNOVJSVGlTUjU3dEItTGlSZUsyZw": 1798430483.327493,
 "CBMiuwFBVV95cUxOVzBfNUpuV2JUTDR0YzlxdkNuWkx1MVFBd1hvcmoyazhpY0c2WGFPWm81VGd3XzRhR09FUi1UVWM2RXBNbDVXRW9BN0s1VHlIbk5qWVFkXy00bGhzYUFSSVdNTHhLbDJWaDMyU3JUY3pvWV9kNGhNMVFXVHNRb01XTi14VDAyTmlvdHh0S1ctNHdOZG5BZjR6ZXNtSmZjV2FueTJoUUhXd2UxbTA1VWh2MXlzU2VhZVlBaHB3": 1798430925.171182,
-"https://www.diarioconstitucional.cl/educacion-civica/juzgado-de-policia-local-2": 1798431143.971763
+"https://www.diarioconstitucional.cl/educacion-civica/juzgado-de-policia-local-2": 1798431143.971763,
+"https://www.diarioconstitucional.cl/educacion-civica/contraloria-general-de-la-republica-2": 1798431369.283855
 },
 "titulos": [
 [
@@ -1517,6 +1518,10 @@
 [
 "juzgado local policia",
 1798431143.971763
+],
+[
+"contraloria general republica",
+1798431369.283855
 ]
 ]
 }
