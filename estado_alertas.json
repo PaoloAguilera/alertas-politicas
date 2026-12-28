@@ -366,7 +366,8 @@
 "CBMiogFBVV95cUxQOUc0YzBoUFFHTDhpMWtWN3BNNS1pMHNJYVVGM0ZleGRMVS1xOWxMSTlobVB1VmNLM3JPaW1qRUxWb0tQVDJrWnlwWlhwYUFyOUpweG5NOG9JcXRPOVBpaWRtMkZBZ0RobWFpLWM2c2JqRFFUdXZrS0Zwamd1ZDJjMW1aWGIwYU8xd1ZwTGUtNGkwbGxkYzQ2dDdiSXByOE1aMXc": 1798426076.732532,
 "https://www.diarioconstitucional.cl/educacion-civica/que-es-el-imputado-en-el-proceso-penal-chileno": 1798428041.376423,
 "CBMifkFVX3lxTE0tdWVYM1RicGhfSG9FTDMwdDRteG5lQ0ZfamFyYjFGZ1Y1Y3FhTTB1ZkFRcmJ4bmhPakdiTWhmV0JtSUYzaXNWbVR6bkR4Y1BqdUMwUW5hRVdXeW5aQnhLcGktQllxeWhERG8wSUNXaDkwQ0Z4QjY2Q0t4SlRBdw": 1798428489.712221,
-"https://www.diarioconstitucional.cl/educacion-civica/que-es-el-fisco": 1798428489.712221
+"https://www.diarioconstitucional.cl/educacion-civica/que-es-el-fisco": 1798428489.712221,
+"https://www.diarioconstitucional.cl/educacion-civica/el-procedimiento-abreviado": 1798428709.647642
 },
 "titulos": [
 [
@@ -1492,6 +1493,10 @@
 [
 "fisco",
 1798428489.712221
+],
+[
+"abreviado procedimiento",
+1798428709.647642
 ]
 ]
 }
