@@ -648,7 +648,8 @@
 "https://www.latercera.com/politica/noticia/las-razones-de-la-moneda-para-no-decretar-estado-de-catastrofe-por-la-emergencia-en-los-bronces/": 1798590716.799635,
 "https://www.diarioconstitucional.cl/educacion-civica/que-es-la-interpelacion-en-chile": 1798590978.906651,
 "https://www.diarioconstitucional.cl/educacion-civica/los-medios-de-impugnacion": 1798591252.455872,
-"https://www.diarioconstitucional.cl/educacion-civica/obligaciones-tributarias": 1798591525.129405
+"https://www.diarioconstitucional.cl/educacion-civica/obligaciones-tributarias": 1798591525.129405,
+"https://www.latercera.com/nacional/noticia/subsecretario-pavez-afirma-que-deshielos-por-ola-de-calor-entre-coquimbo-y-los-lagos-no-debieran-generar-afectacion-en-los-bronces/": 1798591790.684666
 },
 "titulos": [
 [
@@ -2738,6 +2739,10 @@
 [
 "obligaciones tributarias",
 1798591525.129405
+],
+[
+"afectacion afirma bronces calor coquimbo debieran deshielos generar lagos ola pavez subsecretario",
+1798591790.684666
 ]
 ]
 }
