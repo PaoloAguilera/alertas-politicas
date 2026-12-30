@@ -648,7 +648,8 @@
 "https://www.theclinic.cl/?p=1839529": 1798596084.297946,
 "https://www.diarioconstitucional.cl/educacion-civica/que-es-un-monopolio-en-chile": 1798598182.51836,
 "https://www.diarioconstitucional.cl/educacion-civica/la-politica": 1798598182.51836,
-"https://www.diarioconstitucional.cl/educacion-civica/que-es-la-mora": 1798598456.843904
+"https://www.diarioconstitucional.cl/educacion-civica/que-es-la-mora": 1798598456.843904,
+"https://www.diarioconstitucional.cl/educacion-civica/ley-de-quorum-calificado-2": 1798598731.883084
 },
 "titulos": [
 [
@@ -2750,6 +2751,10 @@
 [
 "mora",
 1798598456.843904
+],
+[
+"calificado ley quorum",
+1798598731.883084
 ]
 ]
 }
