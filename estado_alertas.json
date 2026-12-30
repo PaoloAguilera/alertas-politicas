@@ -647,7 +647,8 @@
 "https://www.ex-ante.cl/?p=397594": 1798595553.057979,
 "https://www.theclinic.cl/?p=1839529": 1798596084.297946,
 "https://www.diarioconstitucional.cl/educacion-civica/que-es-un-monopolio-en-chile": 1798598182.51836,
-"https://www.diarioconstitucional.cl/educacion-civica/la-politica": 1798598182.51836
+"https://www.diarioconstitucional.cl/educacion-civica/la-politica": 1798598182.51836,
+"https://www.diarioconstitucional.cl/educacion-civica/que-es-la-mora": 1798598456.843904
 },
 "titulos": [
 [
@@ -2745,6 +2746,10 @@
 [
 "politica",
 1798598182.51836
+],
+[
+"mora",
+1798598456.843904
 ]
 ]
 }
