@@ -1,6 +1,5 @@
 {
 "vistos": {
-"https://www.ciperchile.cl/?p=203430": 1798565498.065493,
 "https://www.ex-ante.cl/?p=397430": 1798566361.424237,
 "CBMidEFVX3lxTE9pMUJKejhmRlZaVlVvbGFFdDR6ZktCRDBQdk41aW9OT3NQeDhQLXVqOXhxTzFqMTJtemNWY09OcDdUSGZQekVXdUhxQXRGNEkxSHZ2Qk1YdWtUN0pfZnpHUnlRb0Q2NXlPQjJmenVtZzhrVTFO": 1798566794.154919,
 "CBMiyAFBVV95cUxPY3FFQ3ltLVRYaTNkUkFZUEl4MTcxMlZOa0JJWlk3WEdDWnF0NXBjMjgxdWhBUEpJdFNrRi1rSEk3RXBHV3FEM1hpSjVVazBudnJqN25Cbkg1UVZrZW5JRUtzNkZBSHViX2pIaEF5NWdPaFBsbW1EU0NsbWxpRTZxbVVsTmxONkFSNjVQYVhtUUVMMi05NUlhWmFJTjl0ZFFndGdkSGM0WUE0NThYZWkwU1VjYU9zR0s1Q2hNNGx0ZE50ck1DemN2Qg": 1798567009.985342,
@@ -658,13 +657,10 @@
 "CBMi5AFBVV95cUxNeHJRRERtV21iRkFpcjh5U0lkcGNqa05JdTVhY20xbHVKeXd0MWotNXktMUUzSmMwSlFuNkF2eTB4Ti1EOXdta3JnMXhkb2RyRTVmMFJDUVY4T3VPU2FISndxRE5kdGJBeDl5YUg4OTFObWpEU3F3bHJwcTJIc1YtbTdtOHNMeU1ieVZ0UEM1U092Q0N0dFgzRXBFX3l2X0hfNzBkRURQbXBIc210OGFjZUx4T3pUWm1sekk4VHlzRkVna2U5SmdqR3FmVV8yWlgtbm5iajN5VzA4QVl6ZUw3WGk2aVE": 1798823997.644353,
 "https://www.diarioconstitucional.cl/entrevistas/andrea-harlen-perez-que-falta-en-chile-para-aplicar-la-nueva-ley-de-proteccion-de-datos-personales": 1798823997.644353,
 "CBMi3wFBVV95cUxQX1JRemQ2cGp1cDVZeHFBY1UzTFdROEctN1I5TnJSbHpJVHVMRWgtR2xOV3h4bENQTzF4OVVpb1Iya0Vaa0FETWVINXB4dXZMdTkyajREYUp1cHhZdFBFSngzb2JmWktNcVRwVXVHc2xHUDVCZjk3VkZsQzl0Yk5hRjdlbnVGQXVUVDlQMHpuTEsyZGxrSWNYa2hDdE9paklFOEtCRGFIWWhwMVJUNUY0cHhKWDQxUm1rTHFON3BXeVQ0d2pFYUFYZjNrd05UNE9ZWkd5VGx6SkpEWmFRS1hn": 1798824431.586465,
-"CBMi2wFBVV95cUxOUzQwRDRTa0hPcnd4RE5SUWY1MVpwVVJBc2FzU1MyTWVNZXJNTTRjblRrVVRLaEExUzJsN2h4SVlZb29kRVU5ZXF6azFrVXpwQlE5S3ZqbndhMGFkQWpUTldsc0FrZlZPVl92dkdYZlVxRWJNRG9rMV9HeTl3UGxBemZLUmtHSUhuWklvOW8zLS1KZ0ppcEVuX0tPT2UxM05JbnpYcUdVYnZzSmk0cktIY2ZTLVJnY1YwTUd0b0c5Q0JUREdRcFNyMTh2Z1FkblZ2MXpWQm9oOEh2bFE": 1798824647.303316
+"CBMi2wFBVV95cUxOUzQwRDRTa0hPcnd4RE5SUWY1MVpwVVJBc2FzU1MyTWVNZXJNTTRjblRrVVRLaEExUzJsN2h4SVlZb29kRVU5ZXF6azFrVXpwQlE5S3ZqbndhMGFkQWpUTldsc0FrZlZPVl92dkdYZlVxRWJNRG9rMV9HeTl3UGxBemZLUmtHSUhuWklvOW8zLS1KZ0ppcEVuX0tPT2UxM05JbnpYcUdVYnZzSmk0cktIY2ZTLVJnY1YwTUd0b0c5Q0JUREdRcFNyMTh2Z1FkblZ2MXpWQm9oOEh2bFE": 1798824647.303316,
+"https://www.latercera.com/nacional/noticia/indagan-homicidio-frustrado-en-san-bernardo-victima-fue-baleada-en-su-cabeza/": 1798824864.868833
 },
 "titulos": [
-[
-"2027 asuntos eleva gasto gobierno medio nacional oficina presupuestarios recortes religiosos",
-1798565498.065493
-],
 [
 "alessandri dice eleva impugnacion interna lista longueira tension udi",
 1798566361.424237
@@ -2812,6 +2808,10 @@
 [
 "advierte american anglo aun deshielos emergencia exigencias peak termina",
 1798824647.303316
+],
+[
+"baleada bernardo cabeza frustrado homicidio indagan san victima",
+1798824864.868833
 ]
 ]
 }
